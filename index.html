@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang ="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Barbearia Estilo Livre</title>
+
+    <link
+        rel="stylesheet"
+        href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+        integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+        crossorigin="anonymous"
+        >
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark" aria-label="Menu principal">
+            <div class="container">
+                <a class="navbar-brand fw-bold text-warning" href="#home">Estilo Livre</a>
+
+                <button
+                    class="navbar-toggler"
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu-principal"
+                    aria-controls="menu-principal"
+                    aria-expanded="false"
+                    aria-label="Abrir ou fechar o menu"
+                >
+                    <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu-principal">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#sobre">Sobre Nós</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#servicos">Serviços</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+    </header>
+    <main id="home">
+        <section class="text-bg-dark py-4 py-lg-5" aria-labelledby="titulo-home">
+            <div class="container">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-6 text-center text-lg-start">
+                        <h1 id="titulo-home" class="display-4 fw-bold">Corte a barba do teu jeito.</h1>
+                        <p class="lead">Cortes clássicos, degradês e barba na navalha.</p>
+                        <a class="btn btn-warning btn-lg" href="#servicos">Ver serviços</a>
+                    </div>
+
+                    <div class="col-lg-6">
+                        <img
+                            src="img/barbearia.jpg"
+                            class="img-fluid rounded-3"
+                            width="1200"
+                            height="800"
+                           alt="Cadeiras de barbeiro pretas e douradas diante de espelhos em arco"
+                        >
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="sobre" class="bg-body-tertiary py-5" aria-labelledby="titulo-sobre">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <h2 id="titulo-sobre" class="fw-bold mb-3">Sobre Nós</h2>
+                        <p class="lead mb-0">
+                            A Estilo Livre é uma barbearia de bairro que faz desde cortes clássicos até degradês. Cada atendimento começa com uma conversa sobre o seu estilo e sua rotina, pra encontrar um corte fácil de manter no dia a dia.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="servicos" class="py-5" aria-labelledby="titulo-servicos">
+            <div class="container">
+                <h2 id="titulo-sobre" class="fw-bold mb-4">Serviços</h2>
+
+                <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                    <div class="col">
+                        <article class="card h-100 shadow-sm">
+                            <div class="card-body p-4">
+                                <h3 class="card-title h5 fw-bold">Corte clássico</h3>
+                                <p class="card-text">
+                                    Corte na tesoura ou na máquina, com acabamento nanuca e nas costeletas.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                    
+                    <div class="col">
+                        <article class="card h-100 shadow-sm">
+                            <div class="card-body p-4">
+                                <h3 class="card-title h5 fw-bold">Degradê</h3>
+                                <p class="card-text">
+                                    Transição gradual entre comprimentos nas laterais e na nuca.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col">
+                        <article class="card h-100 shadow-sm">
+                            <div class="card-body p-4">
+                                <h3 class="card-title h5 fw-bold">Barba na navalha</h3>
+                                <p class="card-text">
+                                    Ajuste do comprimento e acabamento com navalha para definir o contorno da barba.
+                                </p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="depoimentos" class="bg-body-tertiary py-5" aria-labelledby="titulo-depoimentos">
+            <div class="container">
+                <h2 id="titulo-depoimentos" class="fw-bold text-center mb-4">Depoimentos</h2>
+
+                <div id="carrossel-depoimentos" class="carousel slide text-bg-dark rounded-3">
+                    <div class="carousel-inner" aria-live="polite">
+                        <div class="carousel-item active">
+                            <figure class="w-75 mx-auto my-0 px-3 py-5 text-center">
+                                <blockquote class="blockquote mb-2">
+                                    <p class="mb-0">"Pedi um degradê discreto e ficou do jeito que eu queria."</p>
+                                </blockquote>
+                                <figcaption class="text-warning fw-semibold">Lucas M.</figcaption>
+                            </figure>
+                        </div>
+
+                        <div class="carousel-item">
+                            <figure class="w-75 mx-auto my-0 px-3 py-5 text-center">
+                                <blockquote class="blockquote mb-2">
+                                    <p class="mb-0">"Minha barba ficou bem alinhada. Gostei do acabamento."</p>
+                                </blockquote>
+                                <figcaption class="text-warning fw-semibold">Rafael B.</figcaption>
+                            </figure>
+                        </div>
+
+                        <div class="carousel-item">
+                            <figure class="w-75 mx-auto my-0 px-3 py-5 text-center">
+                                <blockquote class="blockquote mb-2">
+                                    <p class="mb-0">"Fui atendido no horário e saí com um corte fácil de arrumar."</p>
+                                </blockquote>
+                                <figcaption class="text-warning fw-semibold">Mateus S.</figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <button
+                        class="carousel-control-prev"
+                        type="button"
+                        data-bs-target="#carrossel-depoimentos"
+                        data-bs-slide="prev"
+                        aria-label="Depoimento anterior"
+                    >
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                    </button>
+
+                    <button
+                        class="carousel-control-next"
+                        type="button"
+                        data-bs-target="#carrossel-depoimentos"
+                        data-bs-slide="next"
+                        aria-label="Próximo depoimento"
+                    >
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                    </button>
+                </div>
+            </div>
+        </section>
+      
+        <section id="contato" class="py-5" aria-labelledby="titulo-contato">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-7">
+                        <h2 id="titulo-contato" class="fw-bold mb-4">Contato</h2>
+
+                        <form id="formulario-contato" class="border rounded-3 p-4">
+                            <div class="mb-3">
+                                <label for="nome" class="form-label">Nome</label>
+                                <input type="text" id="nome" name="nome" class="form-control" autocomplete="name" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="email" class="form-label">E-mail</label>
+                                <input type="email" id="email" name="email" class="form-control" autocomplete="email" required>
+                            </div>
+
+                            <div class="mb-3">
+                                <label for="mensagem" class="form-label">Mensagem</label>
+                                <textarea id="mensagem" name="mensagem" class="form-control" rows="5" required></textarea>
+                            </div>
+
+                            <button type="submit" class="btn btn-warning fw-semibold">Enviar mensagem</button>
+                            <p id="status-contato" class="text-success mt-3 mb-0" role="status"></p>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script
+        src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu"
+        crossorigin="anonymous"
+    ></script>
+
+    <script>
+    const formularioContato = document.getElementById('formulario-contato');
+    const statusContato = document.getElementById('status-contato');
+
+    formularioContato.addEventListener('submit', function (evento) {
+        evento.preventDefault();
+        statusContato.textContent = 'Campos validados. Envio simulado com sucesso.';
+    });
+</script>
+</body>
+</html>
